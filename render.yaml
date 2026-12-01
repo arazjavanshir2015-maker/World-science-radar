@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: world-science-radar
+    runtime: python
+    plan: free
+    buildCommand: ""
+    startCommand: "python server.py"
+    healthCheckPath: /
+    autoDeploy: true
